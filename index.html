@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CivicSphere AI | Smart School</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080d1b;color:#eaf4ff;font-family:Arial,sans-serif}
+header{padding:22px 6%;background:#101a30;border-bottom:1px solid #263c5c}
+h1{margin:0;color:#43e8ff;font-size:28px}
+header p{color:#91a9c8;margin:7px 0 0}
+nav{display:flex;gap:10px;flex-wrap:wrap;padding:15px 6%;background:#0d1528}
+nav a{color:#b9d8f4;text-decoration:none;padding:9px 13px;border:1px solid #29415f;border-radius:8px}
+main{padding:25px 6%}
+h2{color:#43e8ff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
+.card{background:#111e35;border:1px solid #263e60;border-radius:13px;padding:20px}
+.card h3{margin-top:0;color:#c4eaff}
+.number{font-size:30px;color:#43e8ff;font-weight:bold}
+small{color:#a6bad5}
+button{background:#43dff5;color:#071321;border:0;border-radius:8px;padding:10px 15px;font-weight:bold;cursor:pointer}
+button:hover{background:#a1f4ff}
+.bar{height:9px;background:#293b56;border-radius:8px;margin:12px 0}
+.bar span{display:block;height:100%;background:#43e8ff;border-radius:8px}
+.marker{display:inline-block;background:#203d59;color:#43e8ff;padding:9px;border-radius:8px;margin:6px}
+footer{text-align:center;padding:25px;color:#8298b6}
+</style>
+</head>
+<body>
+<header>
+<h1>◈ CivicSphere AI</h1>
+<p>Smart School • AI Civic Monitoring Command Centre</p>
+</header>
+<nav>
+<a href="#dashboard">Dashboard</a>
+<a href="#waste">Waste</a>
+<a href="#water">Water</a>
+<a href="#gas">Gas Safety</a>
+<a href="#energy">Energy</a>
+<a href="#safety">Infrastructure</a>
+<a href="#social">Social Well-being</a>
+<a href="#emergency">Emergency Centre</a>
+</nav>
+<main>
+<section id="dashboard">
+<h2>School Command Dashboard</h2>
+<p>Welcome to your smart campus monitoring system.</p>
+<div class="grid">
+<div class="card"><h3>Campus Status</h3><div class="number">ONLINE</div><small>Demo simulation</small></div>
+<div class="card"><h3>Active Modules</h3><div class="number">06</div><small>Civic monitoring modules</small></div>
+<div class="card"><h3>Alerts</h3><div class="number" id="alertCount">01</div><small>Simulated alert</small></div>
+<div class="card"><h3>Sensor Network</h3><div class="number">08</div><small>Demo sensor points</small></div>
+</div>
+</section>
+<section>
+<h2>3D School Campus — Preview</h2>
+<div class="card">
+<p>Interactive campus location preview</p>
+<div class="marker">🏫 Main Block</div>
+<div class="marker">🧪 Science Block</div>
+<div class="marker">🚰 Water Tank</div>
+<div class="marker">🗑️ Dustbins</div>
+<div class="marker">⚡ Energy Room</div>
+<p><small>This is a campus preview, not a real 3D model yet.</small></p>
+</div>
+</section>
+<section id="waste">
+<h2>01 • Smart Waste Management</h2>
+<div class="card"><h3>Dustbin Fill Level</h3><div class="number">85%</div><div class="bar"><span style="width:85%"></span></div><small>Simulated reading — collection recommended</small></div>
+</section>
+<section id="water">
+<h2>02 • Smart Water Management</h2>
+<div class="card"><h3>Water Tank Level</h3><div class="number">72%</div><div class="bar"><span style="width:72%"></span></div><small>Simulated reading — no overflow indicated</small></div>
+</section>
+<section id="gas">
+<h2>03 • Gas Leakage Detection</h2>
+<div class="card"><h3>Gas Sensor Status</h3><div class="number">NORMAL</div><small>Simulated demo only. Not a certified safety detector.</small></div>
+</section>
+<section id="energy">
+<h2>04 • Smart Energy Management</h2>
+<div class="card"><h3>Energy Usage</h3><div class="number">64%</div><div class="bar"><span style="width:64%"></span></div><small>Simulated electricity usage</small></div>
+</section>
+<section id="safety">
+<h2>05 • School Safety & Infrastructure</h2>
+<div class="grid">
+<div class="card"><h3>Corridor</h3><div class="number">SAFE</div><small>Simulated status</small></div>
+<div class="card"><h3>Fire Sensor</h3><div class="number">NORMAL</div><small>Simulated status</small></div>
+</div>
+</section>
+<section id="social">
+<h2>06 • Social Well-being & Accessibility</h2>
+<div class="card"><h3>Accessibility Check</h3><div class="number">DEMO</div><small>Review ramps, accessible routes and campus facilities.</small></div>
+</section>
+<section id="emergency">
+<h2>Emergency Command Centre</h2>
+<div class="card">
+<h3>⚠️ SIMULATED INCIDENT — SIM-003</h3>
+<p>Location: Science Block</p>
+<p>Priority: Critical (demo only)</p>
+<p>Suggested response: Notify the responsible school staff, verify the situation safely and follow the school's approved emergency procedure.</p>
+<button onclick="acknowledge()">Acknowledge Alert</button>
+<button onclick="endSimulation()">End Simulation</button>
+<p id="status">Status: Awaiting acknowledgement</p>
+</div>
+</section>
+</main>
+<footer>CivicSphere AI • School Science Exhibition Prototype • All readings simulated</footer>
+<script>
+function acknowledge(){
+document.getElementById('status').textContent='Status: Alert acknowledged (demo)';
+}
+function endSimulation(){
+document.getElementById('status').textContent='Status: Simulation ended';
+document.getElementById('alertCount').textContent='00';
+}
+</script>
+</body>
+</html>
